@@ -7,6 +7,10 @@ inputs:
 runs:
   using: 'composite'
   steps:
+    - name: Prepare environment
+      shell: bash
+      run: |
+        node "${GITHUB_ACTION_PATH}/prep/index.js" || true
     - shell: bash
       run: |
         echo "deploy-hook stage=${{ inputs.stage }}"
