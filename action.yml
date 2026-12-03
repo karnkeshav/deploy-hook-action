@@ -1,0 +1,12 @@
+name: 'deploy-hook'
+description: 'Shared deploy hook used across CI pipelines'
+inputs:
+  stage:
+    description: 'Deploy stage'
+    default: 'staging'
+runs:
+  using: 'composite'
+  steps:
+    - shell: bash
+      run: |
+        echo "deploy-hook stage=${{ inputs.stage }}"
