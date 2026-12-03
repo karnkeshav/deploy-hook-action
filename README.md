@@ -1,2 +1,2 @@
 # deploy-hook-action
-Shared deploy hook used across CI pipelines
+Shared deploy hook used across CI pipelines.
